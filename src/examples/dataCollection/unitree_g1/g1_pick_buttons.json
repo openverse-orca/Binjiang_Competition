@@ -1,5 +1,15 @@
 {
-    "version": "3.0",
+    "version": "4.0",
+    "level": {
+        "name": "binjiang_competition_2026",
+        "path": "levels/e071469a36d3c8aa/binjiang_competition_2026/binjiang_competition_2026/binjiang_competition_2026.spawnable",
+        "package_reference": {
+            "name": "Binjiang_Competition_2026",
+            "tech_name": "binjiang_competition_2026",
+            "author": "Orca",
+            "project_name": "binjiang_competition_2026"
+        }
+    },
     "viewport_camera_transform": {
         "position": [
             13.533036231994629,
@@ -761,12 +771,16 @@
     ],
     "package_references": [
         {
-            "id": "f00cbe2a-3479-4dd6-8038-4899758d9199",
-            "name": "Binjiang_Competition_2026"
+            "name": "Binjiang_Competition_2026",
+            "tech_name": "binjiang_competition_2026",
+            "author": "Orca",
+            "project_name": "binjiang_competition_2026"
         },
         {
-            "id": "8f938f37-e756-498c-9818-13bbbcefb8ab",
-            "name": "g1_pick"
+            "name": "g1_pick",
+            "tech_name": "g1_pick",
+            "author": "admin_test_2",
+            "project_name": "default_project"
         }
     ]
 }
